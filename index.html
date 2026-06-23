@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>NO MERCY AI | The AI That Turns Insecurities Into Comedy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Inter:wght@400;500;600&family=Geist:wght@400;500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(221, 183, 255, 0.5);
+            box-shadow: 0 0 20px rgba(221, 183, 255, 0.15);
+            transform: translateY(-4px);
+        }
+        .neon-text-gradient {
+            background: linear-gradient(to right, #ddb7ff, #842bd2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .neon-border-glow {
+            box-shadow: 0 0 15px rgba(221, 183, 255, 0.4);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .roast-slider-container {
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353535;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ddb7ff;
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(221, 183, 255, 0.5);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#353535",
+                        "on-secondary-container": "#b0b2ff",
+                        "secondary": "#c0c1ff",
+                        "inverse-on-surface": "#303030",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#393939",
+                        "on-primary-container": "#400071",
+                        "on-background": "#e2e2e2",
+                        "outline-variant": "#4d4354",
+                        "surface": "#131313",
+                        "surface-variant": "#353535",
+                        "outline": "#988d9f",
+                        "on-primary": "#490080",
+                        "on-tertiary-fixed": "#3d0026",
+                        "inverse-surface": "#e2e2e2",
+                        "on-surface": "#e2e2e2",
+                        "primary-container": "#b76dff",
+                        "tertiary-fixed": "#ffd8e7",
+                        "on-secondary-fixed-variant": "#2f2ebe",
+                        "on-primary-fixed-variant": "#6900b3",
+                        "inverse-primary": "#842bd2",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#cfc2d6",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#3131c0",
+                        "on-tertiary": "#620040",
+                        "surface-container-low": "#1b1b1b",
+                        "tertiary-container": "#e364a7",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#f0dbff",
+                        "background": "#131313",
+                        "on-primary-fixed": "#2c0051",
+                        "surface-tint": "#ddb7ff",
+                        "tertiary": "#ffafd3",
+                        "primary-fixed-dim": "#ddb7ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#560038",
+                        "surface-container": "#1f1f1f",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e1e0ff",
+                        "on-secondary": "#1000a9",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "tertiary-fixed-dim": "#ffafd3",
+                        "primary": "#ddb7ff",
+                        "on-secondary-fixed": "#07006c",
+                        "on-tertiary-fixed-variant": "#85145a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-md": "16px",
+                        "section-gap": "120px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "label-mono": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "display-2xl": ["Montserrat"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "display-2xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background selection:bg-primary selection:text-on-primary">
+    <!-- Top Navigation Bar -->
+    <nav class="sticky top-0 w-full z-50 bg-surface/3 backdrop-blur-xl border-b border-white/10 shadow-[0_0_15px_rgba(221,183,255,0.1)]">
+        <div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+            <div class="flex items-center gap-3 cursor-pointer" id="nav-logo">
+                <div class="h-10 w-10 bg-gradient-to-br from-primary to-inverse-primary rounded-full flex items-center justify-center shadow-[0_0_10px_rgba(221,183,255,0.5)]">
+                    <span class="material-symbols-outlined text-background font-bold select-none">sentiment_very_dissatisfied</span>
+                </div>
+                <span class="text-xl font-bold font-headline-md neon-text-gradient tracking-wider">NO MERCY AI</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#landing" class="text-sm font-medium hover:text-primary transition-colors">Home</a>
+                <a href="#battle" class="text-sm font-medium hover:text-primary transition-colors">Battle Arena</a>
+                <a href="#leaderboard" class="text-sm font-medium hover:text-primary transition-colors">Leaderboard</a>
+                <a href="#dashboard" class="text-sm font-medium hover:text-primary transition-colors">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Mounting Point -->
+    <div id="app" class="min-h-[calc(100vh-73px)] flex flex-col justify-between"></div>
+
+    <!-- Script Injection -->
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
